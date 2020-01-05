@@ -55,3 +55,5 @@ Wait a while follow prompts
 Wait a while follow prompts
 
 `openssl dhparam -out /etc/openvpn/dh2048.pem 2048`
+
+Wait a long time
