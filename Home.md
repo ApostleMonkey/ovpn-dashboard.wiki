@@ -10,11 +10,10 @@ Tested on Raspbian 9 "Stretch"
 
 follow any publicly available instructions on how to enable and test fastcgi and php on lighttpd
 
-`# apt-get install openvpn`
-`# apt-get install easy-rsa`
-`# cp -r /usr/share/easy-rsa /etc/openvpn/easy-rsa2`
-
 follow any publicly available instructions on how to set up an openvpn CA with easy-rsa
+
+[https://help.ubuntu.com/lts/serverguide/openvpn](https://help.ubuntu.com/lts/serverguide/openvpn)
+
 copy all files of this repository to the corresponding folders on your system
 
 `# service openvpn restart`
