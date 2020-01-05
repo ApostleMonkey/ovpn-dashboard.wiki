@@ -3,3 +3,21 @@ Tested on Raspbian 9 "Stretch"
 `sudo apt-get update`
 
 `sudo apt-get upgrade`
+
+`sudo apt-get install openvpn easy-rsa`
+
+`gunzip -c /usr/share/doc/openvpn/examples/sample-config-files/server.conf.gz > /etc/openvpn/server.conf`
+
+change config to server.conf
+
+Do some network settings to allow users access the server on the same network of OpenVPN server.First, Allow IP forwarding on the server by executing the below commands to set net.ipv4.ip_forward value to 1 in /etc/sysctl.conf file.
+
+`echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf`
+
+`sudo sysctl -p`
+
+Masquerade the internet traffic coming from VPN network (10.8.0.0/24) to systems local network interface (eth0). Where 10.8.0.0 is my VPN network and eth0 is network interface of my system.
+
+`sudo modprobe iptable_nat`
+
+`sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE`
