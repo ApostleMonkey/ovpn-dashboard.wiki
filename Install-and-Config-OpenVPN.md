@@ -34,9 +34,16 @@ Setup CA variables
 
 add your own variables and change the following:
 
-`export KEY_CONFIG=`$EASY_RSA/whichopensslcnf $EASY_RSA``
+`export KEY_CONFIG="$EASY_RSA/whichopensslcnf $EASY_RSA"`
+
+to
+
+`export KEY_CONFIG="$EASY_RSA/openssl-1.0.0.cnf"`
 
 Load the values in system environment.
 
 `source vars`
 
+`./clean-all`
+
+`./build-ca`
