@@ -34,10 +34,7 @@ Setup CA variables
 
 add your own variables and change the following:
 
-> # This variable should point to
-> # the openssl.cnf file included
-> # with easy-rsa.
-> export KEY_CONFIG=`$EASY_RSA/whichopensslcnf $EASY_RSA`
+`export KEY_CONFIG=`$EASY_RSA/whichopensslcnf $EASY_RSA``
 
 Load the values in system environment.
 
