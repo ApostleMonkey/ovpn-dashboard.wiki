@@ -2,9 +2,9 @@ How to set up openVPN Dashboard
 
 Tested on Raspbian 9 "Stretch"
 
-`# apt-get update`
-`# apt-get install lighttpd`
-`# apt-get install php5-cgi`
+`# apt-get update
+# apt-get install lighttpd
+# apt-get install php5-cgi`
 
 follow any publicly available instructions on how to enable and test fastcgi and php on lighttpd
 
