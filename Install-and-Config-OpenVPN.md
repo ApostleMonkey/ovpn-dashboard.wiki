@@ -47,3 +47,7 @@ Load the values in system environment.
 `./clean-all`
 
 `./build-ca`
+
+Wait a while until finished then
+
+`./build-key-server server`
