@@ -21,3 +21,8 @@ Masquerade the internet traffic coming from VPN network (10.8.0.0/24) to systems
 `sudo modprobe iptable_nat`
 
 `sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE`
+
+setup CA
+
+`make-cadir /etc/openvpn/openvpn-ca/`
+`cd /etc/openvpn/openvpn-ca/`
