@@ -48,6 +48,10 @@ Load the values in system environment.
 
 `./build-ca`
 
-Wait a while until finished then
+Wait a while follow prompts
 
 `./build-key-server server`
+
+Wait a while follow prompts
+
+`openssl dhparam -out /etc/openvpn/dh2048.pem 2048`
