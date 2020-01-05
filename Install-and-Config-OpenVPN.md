@@ -10,7 +10,7 @@ Guide to installing and setting up Open VPN on Raspbian 9 "Stretch". slight upda
 
 change config to server.conf
 
-Do some network settings to allow users access the server on the same network of OpenVPN server.First, Allow IP forwarding on the server by executing the below commands to set net.ipv4.ip_forward value to 1 in /etc/sysctl.conf file.
+First, Allow IP forwarding on the server by executing the below commands:
 
 `echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf`
 
