@@ -17,9 +17,13 @@ follow any publicly available instructions on how to set up an openvpn CA with e
 copy all files of this repository to the corresponding folders on your system
 
 `# service openvpn restart`
+
 `# chown www-data:root /etc/openvpn/openvpn.log`
+
 `# chown www-data:root /etc/openvpn/openvpn-status.log`
+
 `# service lighttpd stop`
+
 `# service lighttpd start`
 
 browse to http://localhost
