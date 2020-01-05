@@ -16,11 +16,11 @@ Do some network settings to allow users access the server on the same network of
 
 `sudo sysctl -p`
 
-Masquerade the internet traffic coming from VPN network (10.8.0.0/24) to systems local network interface (eth0). Where 10.8.0.0 is my VPN network and eth0 is network interface of my system.
+Masquerade the internet traffic coming from VPN network to systems local network interface.
 
 `sudo modprobe iptable_nat`
 
-`sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o eth0 -j MASQUERADE`
+`sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o wlan0 -j MASQUERADE`
 
 create CA
 
