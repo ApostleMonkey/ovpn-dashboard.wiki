@@ -1,4 +1,4 @@
-Tested on Raspbian 9 "Stretch"
+Guide to installing and setting up Open VPN on Raspbian 9 "Stretch". slight update to [https://tecadmin.net/install-openvpn-server-ubuntu/](https://tecadmin.net/install-openvpn-server-ubuntu/)
 
 `sudo apt-get update`
 
