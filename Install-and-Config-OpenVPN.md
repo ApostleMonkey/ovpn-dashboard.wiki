@@ -57,3 +57,17 @@ Wait a while follow prompts
 `openssl dhparam -out /etc/openvpn/dh2048.pem 2048`
 
 Wait a long time
+
+`openvpn --genkey --secret /etc/openvpn/openvpn-ca/keys/ta.key`
+
+`cd /etc/openvpn/openvpn-ca/keys`
+
+`sudo cp ca.crt ta.key server.crt server.key /etc/openvpn`
+
+------- 
+
+The server should be ready. Now Start it and check the status
+
+`sudo systemctl start openvpn@server`
+
+`sudo systemctl status openvpn@server`
