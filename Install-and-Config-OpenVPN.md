@@ -1,14 +1,20 @@
 Guide to installing and setting up Open VPN on Raspbian 9 "Stretch". slight update to [https://tecadmin.net/install-openvpn-server-ubuntu/](https://tecadmin.net/install-openvpn-server-ubuntu/)
 
+------- 
+
 `sudo apt-get update`
 
 `sudo apt-get upgrade`
 
 `sudo apt-get install openvpn easy-rsa`
 
+------- 
+
 `gunzip -c /usr/share/doc/openvpn/examples/sample-config-files/server.conf.gz > /etc/openvpn/server.conf`
 
 change config to server.conf
+
+------- 
 
 First, Allow IP forwarding on the server by executing the below commands:
 
@@ -21,6 +27,8 @@ Masquerade the internet traffic coming from VPN network to systems local network
 `sudo modprobe iptable_nat`
 
 `sudo iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o wlan0 -j MASQUERADE`
+
+------- 
 
 create CA
 
@@ -54,6 +62,10 @@ Wait a while follow prompts
 
 Wait a while follow prompts
 
+------- 
+
+Create Keys
+
 `openssl dhparam -out /etc/openvpn/dh2048.pem 2048`
 
 Wait a long time
@@ -71,3 +83,4 @@ The server should be ready. Now Start it and check the status
 `sudo systemctl start openvpn@server`
 
 `sudo systemctl status openvpn@server`
+
