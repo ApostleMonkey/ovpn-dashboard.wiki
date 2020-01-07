@@ -14,6 +14,10 @@ follow any publicly available instructions on how to set up an openvpn CA with e
 
 [https://help.ubuntu.com/lts/serverguide/openvpn](https://help.ubuntu.com/lts/serverguide/openvpn)
 
+`$ ln -s /etc/lighttpd/conf-available/10-fastcgi.conf /etc/lighttpd/conf-enabled/`
+
+`$ ln -s /etc/lighttpd/conf-available/15-fastcgi-php.conf /etc/lighttpd/conf-enabled/`
+
 copy all files of this repository to the corresponding folders on your system
 
 `# service openvpn restart`
