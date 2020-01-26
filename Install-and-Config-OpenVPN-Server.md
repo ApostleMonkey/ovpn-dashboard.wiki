@@ -20,7 +20,7 @@ or, cp the server conf from this repo:
 
 ------- 
 
-First, Allow IP forwarding on the server by executing the below commands:
+Then allow IP forwarding on the server by executing the below commands:
 
 `echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf`
 
@@ -44,11 +44,11 @@ Setup CA variables
 
 `sudo nano vars`
 
-add your own variables and change the following:
+Add your own variables and change the following:
 
 `export KEY_CONFIG="$EASY_RSA/whichopensslcnf $EASY_RSA"`
 
-to
+to (your relevant openssl config)
 
 `export KEY_CONFIG="$EASY_RSA/openssl-1.0.0.cnf"`
 
