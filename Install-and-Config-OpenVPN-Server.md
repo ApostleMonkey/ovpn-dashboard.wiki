@@ -10,9 +10,13 @@ Guide to installing and setting up Open VPN on Raspbian 9 "Stretch". slight upda
 
 ------- 
 
+Extract the server config from the samples:
+
 `gunzip -c /usr/share/doc/openvpn/examples/sample-config-files/server.conf.gz > /etc/openvpn/server.conf`
 
-change config to server.conf
+or, cp the server conf from this repo:
+
+`sudo cp <repo>/etc/openvpn/server.conf /etc/openvpn/server.conf`
 
 ------- 
 
