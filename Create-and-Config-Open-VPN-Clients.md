@@ -1,8 +1,8 @@
 You OpenVPN server is ready to use. Now generate the client configuration files including the private key, certificates. I have made this process easier for you to generate any number of configurations files using a simple script. Follow the below steps to generate configuration files. Make sure to use correct directory structure.
 
-`mkdir /etc/openvpn/clients`
+`mkdir /etc/openvpn/ccd`
 
-`cd /etc/openvpn/clients`
+`cd /etc/openvpn/ccd`
 
 Create a shell script file as below.
 
