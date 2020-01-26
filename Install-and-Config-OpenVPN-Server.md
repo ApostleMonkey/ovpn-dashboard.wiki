@@ -88,3 +88,10 @@ The server should be ready. Now Start it and check the status
 
 `sudo systemctl status openvpn@server`
 
+-------
+
+If you encounter issues the following will be of use:
+
+`less /etc/openvpn/openvpn.log`
+
+`sudo systemctl status openvpn@server`
