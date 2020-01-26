@@ -4,12 +4,16 @@ You OpenVPN server is ready to use. Now generate the client configuration files 
 
 `cd /etc/openvpn/ccd`
 
+copy the config creation script from <repo>/ccd to /etc/openvpn/ccd
+
+or
+
 Create a shell script file as below.
 
 `nano make-vpn-client.sh`
 
 copy the content from [make-ovpn-client.sh](https://github.com/ApostleMonkey/ovpn-dashboard/blob/master/OpenVPN/make-ovpn-client.sh). Update the OPENVPN_SERVER variable with the correct OpenVPN server ip address and save it.
 
-`chmod +x ./make-vpn-client.sh`
+`chmod +x make-ovpn-client.sh`
 
 `./make-vpn-client.sh vpnclient1`
