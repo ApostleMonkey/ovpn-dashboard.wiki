@@ -12,7 +12,7 @@ Create a shell script file as below.
 
 `nano make-vpn-client.sh`
 
-copy the content from [make-ovpn-client.sh](https://github.com/ApostleMonkey/ovpn-dashboard/blob/master/OpenVPN/make-ovpn-client.sh). Update the OPENVPN_SERVER variable with the correct OpenVPN server ip address and save it.
+copy the content from [make-ovpn-client.sh](https://github.com/ApostleMonkey/ovpn-dashboard/blob/master/etc/openvpn/ccd/make-ovpn-client.sh). Update the OPENVPN_SERVER variable with the correct OpenVPN server ip address and save it.
 
 `chmod +x make-ovpn-client.sh`
 
